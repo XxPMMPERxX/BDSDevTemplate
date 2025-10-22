@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Template BP",
+    "description": "Template BP",
+    "uuid": "816f0a99-ad42-4db5-861a-0b92532003bf",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 19, 0]
+  },
+  "modules": [
+    {
+      "description": "script",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "d6018962-9cdb-424d-ad2b-0e594771a670",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name":"@minecraft/server",
+      "version": "2.3.0-beta"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0-beta"
+    },
+    {
+      "module_name": "@minecraft/server-net",
+      "version": "1.0.0-beta"
+    }
+  ],
+  "metadata": {
+    "authors": []
+  }
+}
